@@ -6,8 +6,8 @@ Este documento sirve como guía rápida para que un nuevo integrante del equipo 
 
 ## 1. Accesos iniciales
 - [ ] Acceso a la cuenta de GitHub de la organización.
-- [ ] Permisos en el servidor interno (`\\servidor\desarrollos\`).
-- [ ] Agregado a los grupos de comunicación interna (WhatsApp / Teams).
+- [ ] Permisos en el servidor interno (`H:\SISTEMAS\desarrollos\saipe_hub`).
+- [ ] Agregado a los grupos de comunicación interna (Slack).
 
 ---
 
@@ -15,7 +15,7 @@ Este documento sirve como guía rápida para que un nuevo integrante del equipo 
 - [ ] **Git** instalado y configurado con tu usuario de GitHub.
 - [ ] **Python 3.11** (preferido) o compatible.
 - [ ] **pip** y **venv** activos.
-- [ ] **Visual Studio Code** (u otro editor con soporte para Python).
+- [ ] **Cursor** (u otro editor con soporte para Python).
 - [ ] **Pre-commit** y **Ruff**:
   ```bash
   pip install pre-commit ruff
