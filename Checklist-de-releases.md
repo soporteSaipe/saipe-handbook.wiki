@@ -74,7 +74,7 @@ Cada nueva versión de un bot debe seguir estos pasos antes de distribuirse a lo
 
 ---
 
-## 📑 Registro de Releases (Changelog Centralizado)
+## Registro de Releases (Changelog Centralizado)
 *(Ejemplo de tabla en handbook central)*
 
 | Bot        | Versión | Fecha       | Cambios principales                  | Responsable |
